@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ECOJOTA TOURS | Vive Chile</title>
+<style>
+:root{--navy:#001b3d;--blue:#0647c7;--red:#f01d28;--ink:#07162b;--muted:#687386;--line:#e5e9ef;--wa:#25D366}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,Segoe UI,Arial;background:#fff;color:var(--ink)}a{text-decoration:none;color:inherit}.wrap{width:min(1180px,calc(100% - 36px));margin:auto}
+.hero{min-height:510px;color:#fff;position:relative;overflow:hidden;background:linear-gradient(90deg,#00101fea 0%,#001d43d8 48%,#00162f9c 100%),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=90') center/cover}
+.hero:after{content:"";position:absolute;left:-3%;right:-3%;bottom:-58px;height:120px;background:#fff;border-radius:50% 50% 0 0/45% 45% 0 0;transform:rotate(-1deg)}
+nav{height:72px;display:flex;align-items:center;justify-content:flex-end;gap:34px;position:relative;z-index:4;font-size:14px;font-weight:800}.waTop{background:var(--red);padding:11px 17px;border-radius:13px}
+.heroGrid{display:grid;grid-template-columns:1fr 1.1fr;gap:55px;align-items:center;position:relative;z-index:2;padding:30px 0 100px}
+.logoArea{text-align:center}.radar{width:290px;height:290px;margin:auto;border-radius:50%;position:relative;background:repeating-radial-gradient(circle,#0b9d3b 0 2px,#087d31 3px 25px);border:11px solid #f6f7f9;box-shadow:0 0 0 6px #071321,0 15px 35px #0008}
+.radar:before{content:"";position:absolute;inset:50% 50% 0 0;background:linear-gradient(45deg,#76ff99aa,transparent);transform-origin:100% 0;transform:rotate(-35deg)}
+.people{position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);font-size:76px;white-space:nowrap;filter:drop-shadow(0 6px 2px #001)}
+.brandBadge{position:absolute;left:50%;bottom:-78px;transform:translateX(-50%) rotate(-2deg);background:#071321;border:5px solid white;border-radius:17px;padding:7px 22px;line-height:.8;font-weight:1000;font-style:italic;font-size:44px;box-shadow:0 8px 15px #0006}.brandBadge b{display:block;color:var(--red);font-size:34px;letter-spacing:2px}
+.copy h1{font-size:55px;line-height:.95;font-style:italic;margin:0 0 22px;letter-spacing:-2px}.copy p{font-size:18px;line-height:1.5;color:#e3e9f1;max-width:570px}.redstroke{height:7px;width:290px;background:var(--red);border-radius:100%;transform:rotate(-3deg);margin:-8px 0 25px 160px}.cta{display:inline-flex;background:var(--red);color:white;padding:15px 25px;border-radius:12px;font-weight:950;font-size:18px}
+.benefits{position:relative;z-index:5;margin-top:-28px;display:grid;grid-template-columns:repeat(4,1fr);gap:15px;background:#fff;padding:25px 15px 18px}.benefit{display:flex;align-items:center;justify-content:center;gap:12px;font-weight:900}.ico{font-size:28px}
+.tours{padding:28px 0 80px}.sectionTitle{display:flex;justify-content:center;align-items:center;gap:24px;margin:12px 0 30px}.sectionTitle h2{font-size:35px;margin:0}.line{height:5px;width:155px;background:linear-gradient(90deg,var(--blue),#fff,var(--red));border-radius:10px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.card{border-radius:15px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 10px 28px #001b3d18;transition:.2s}.card:hover{transform:translateY(-5px)}.photo{height:205px;background-size:cover;background-position:center;position:relative}.cupos{position:absolute;right:12px;top:12px;background:var(--red);color:white;padding:7px 11px;border-radius:8px;font-weight:900;font-size:12px}.body{padding:17px}.body h3{font-size:25px;margin:0 0 9px}.meta{display:grid;gap:7px;font-size:14px}.price{font-size:27px;color:var(--red);font-weight:1000;margin:12px 0}.reserve{display:block;text-align:center;background:var(--blue);color:#fff;padding:12px;border-radius:9px;font-weight:900}.why{background:#061426;color:white;padding:70px 0}.why h2{text-align:center;font-size:36px}.whygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.whybox{background:#ffffff0b;border:1px solid #ffffff18;border-radius:16px;padding:24px}.whybox span{font-size:30px}.whybox p{color:#c6d1df;line-height:1.5}
+footer{background:#020912;color:#b8c2cf;text-align:center;padding:28px;border-top:5px solid var(--red)}.float{position:fixed;right:22px;bottom:22px;z-index:10;width:62px;height:62px;border-radius:50%;background:var(--red);color:white;display:grid;place-items:center;font-size:28px;border:3px solid white;box-shadow:0 8px 25px #0005}
+@media(max-width:850px){nav a:not(.waTop){display:none}.heroGrid{grid-template-columns:1fr;padding-top:5px}.logoArea{display:none}.copy{text-align:center}.copy p{margin:auto}.redstroke{margin:0 auto 24px}.benefits{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}.sectionTitle .line{display:none}.whygrid{grid-template-columns:1fr}.copy h1{font-size:46px}}
+@media(max-width:500px){.benefits{grid-template-columns:1fr}.hero{min-height:600px}.sectionTitle h2{font-size:29px}.wrap{width:min(100% - 26px,1180px)}}
+</style></head>
+<body>
+<header class="hero">
+<div class="wrap">
+<nav><a href="#">Inicio</a><a href="#tours">Tours</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a><a class="waTop" target="_blank" href="https://wa.me/56966592073?text=Hola%20ECOJOTA%20TOURS%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20tours">💬 WhatsApp</a></nav>
+<div class="heroGrid">
+<div class="logoArea"><div class="radar"><div class="people">🤳😎 👒😊 🧢😄</div><div class="brandBadge">ECOJOTA<b>TOURS</b></div></div></div>
+<div class="copy"><h1>Vive Chile<br>con ECOJOTA TOURS</h1><div class="redstroke"></div><p>Tours, naturaleza y experiencias inolvidables por los mejores destinos de Chile.</p><a class="cta" target="_blank" href="https://wa.me/56966592073?text=Hola%20ECOJOTA%20TOURS%2C%20quiero%20reservar%20un%20tour">💬 Reserva por WhatsApp</a></div>
+</div></div></header>
+
+<div class="wrap benefits">
+<div class="benefit"><span class="ico">🏔️</span>Destinos increíbles</div><div class="benefit"><span class="ico">👥</span>Experiencias grupales</div><div class="benefit"><span class="ico">🛡️</span>Viaje organizado</div><div class="benefit"><span class="ico">📅</span>Reserva fácil</div>
+</div>
+
+<section class="tours" id="tours"><div class="wrap">
+<div class="sectionTitle"><div class="line"></div><h2>Nuestros Tours Destacados</h2><div class="line"></div></div>
+<div class="cards">
+<article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85')"><span class="cupos">15 cupos</span></div><div class="body"><h3>Cajón del Maipo</h3><div class="meta"><span>📅 Sábado 5 de Septiembre</span><span>🕘 Día completo</span></div><div class="price">$39.990</div><a class="reserve" target="_blank" href="https://wa.me/56966592073?text=Hola%2C%20quiero%20reservar%20el%20tour%20Caj%C3%B3n%20del%20Maipo">💬 Reservar por WhatsApp</a></div></article>
+<article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85')"><span class="cupos">20 cupos</span></div><div class="body"><h3>Valparaíso y Viña del Mar</h3><div class="meta"><span>📅 Sábado 12 de Septiembre</span><span>🕘 Día completo</span></div><div class="price">$44.990</div><a class="reserve" target="_blank" href="https://wa.me/56966592073?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20tour%20Valpara%C3%ADso%20y%20Vi%C3%B1a">💬 Reservar por WhatsApp</a></div></article>
+<article class="card"><div class="photo" style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85')"><span class="cupos">12 cupos</span></div><div class="body"><h3>Farellones</h3><div class="meta"><span>📅 Domingo 13 de Septiembre</span><span>🕘 Día completo</span></div><div class="price">$46.990</div><a class="reserve" target="_blank" href="https://wa.me/56966592073?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20tour%20Farellones">💬 Reservar por WhatsApp</a></div></article>
+</div></div></section>
+
+<section class="why" id="nosotros"><div class="wrap"><h2>Viaja con ECOJOTA TOURS</h2><div class="whygrid"><div class="whybox"><span>🗺️</span><h3>Conoce nuevos destinos</h3><p>Escapadas y experiencias para descubrir distintos rincones de Chile.</p></div><div class="whybox"><span>👨‍👩‍👧‍👦</span><h3>Disfruta en grupo</h3><p>Panoramas para amigos, parejas, familias y viajeros que quieren compartir.</p></div><div class="whybox"><span>💬</span><h3>Atención directa</h3><p>Consulta fechas, cupos y detalles de cada salida directamente por WhatsApp.</p></div></div></div></section>
+<footer id="contacto">© 2026 ECOJOTA TOURS · Chile · WhatsApp +56 9 6659 2073</footer>
+<a class="float" target="_blank" href="https://wa.me/56966592073?text=Hola%20ECOJOTA%20TOURS%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20tours">💬</a>
+</body></html>
